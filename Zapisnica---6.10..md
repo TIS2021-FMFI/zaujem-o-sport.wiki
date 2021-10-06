@@ -1,0 +1,1 @@
+Pritomni - vsetci
